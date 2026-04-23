@@ -1,0 +1,90 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>New Service Enquiry</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #f4f7fa; color: #334155;">
+    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr>
+            <td style="padding: 40px 0 30px 0;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" width="600" style="background-color: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">
+                    <!-- Header -->
+                    <tr>
+                        <td align="center" style="padding: 40px 0 30px 0; background: linear-gradient(135deg, #059669 0%, #0ea5e9 100%); border-radius: 12px 12px 0 0;">
+                            <h1 style="margin: 0; color: #ffffff; font-size: 28px; font-weight: 700; letter-spacing: -0.025em;">New Service Enquiry</h1>
+                            <p style="margin: 10px 0 0 0; color: #d1fae5; font-size: 16px;">Client enquiry notification</p>
+                        </td>
+                    </tr>
+                    <!-- Body -->
+                    <tr>
+                        <td style="padding: 40px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td style="padding-bottom: 30px;">
+                                        <span style="font-size: 12px; font-weight: 700; color: #059669; text-transform: uppercase; letter-spacing: 0.05em;">Client Details</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <td width="50%" style="padding-bottom: 20px;">
+                                                    <p style="margin: 0; font-size: 11px; color: #94a3b8; text-transform: uppercase; font-weight: 600;">Client Name</p>
+                                                    <p style="margin: 4px 0 0 0; font-size: 15px; font-weight: 600; color: #1e293b;"><%= typeof name !== 'undefined' ? name : 'N/A' %></p>
+                                                </td>
+                                                <td width="50%" style="padding-bottom: 20px;">
+                                                    <p style="margin: 0; font-size: 11px; color: #94a3b8; text-transform: uppercase; font-weight: 600;">Phone Number</p>
+                                                    <p style="margin: 4px 0 0 0; font-size: 15px; font-weight: 600; color: #1e293b;"><%= typeof phoneNumber !== 'undefined' ? phoneNumber : 'N/A' %></p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2" style="padding-bottom: 20px;">
+                                                    <p style="margin: 0; font-size: 11px; color: #94a3b8; text-transform: uppercase; font-weight: 600;">Email Address</p>
+                                                    <p style="margin: 4px 0 0 0; font-size: 15px; font-weight: 600; color: #1e293b;"><a href="mailto:<%= email %>" style="color: #059669; text-decoration: none;"><%= typeof email !== 'undefined' ? email : 'N/A' %></a></p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2" style="padding-bottom: 20px;">
+                                                    <p style="margin: 0; font-size: 11px; color: #94a3b8; text-transform: uppercase; font-weight: 600;">Company Name</p>
+                                                    <p style="margin: 4px 0 0 0; font-size: 15px; font-weight: 600; color: #1e293b;"><%= typeof companyName !== 'undefined' ? companyName : 'N/A' %></p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2" style="padding: 16px; background-color: #f0fdf4; border-radius: 8px; border: 1px solid #dcfce7;">
+                                                    <p style="margin: 0; font-size: 11px; color: #059669; text-transform: uppercase; font-weight: 600;">Service Required</p>
+                                                    <p style="margin: 4px 0 0 0; font-size: 16px; font-weight: 700; color: #059669;"><%= typeof serviceRequired !== 'undefined' ? serviceRequired : 'N/A' %></p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 40px; padding-bottom: 15px;">
+                                        <span style="font-size: 12px; font-weight: 700; color: #059669; text-transform: uppercase; letter-spacing: 0.05em;">Message Body</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div style="background-color: #f8fafc; border: 1px dashed #cbd5e1; padding: 20px; border-radius: 8px;">
+                                            <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #334155; white-space: pre-wrap;"><%= typeof message !== 'undefined' ? message : 'No message provided.' %></p>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <!-- Footer -->
+                    <tr>
+                        <td align="center" style="padding: 30px; background-color: #f8fafc; border-top: 1px solid #e2e8f0; border-radius: 0 0 12px 12px;">
+                            <p style="margin: 0; font-size: 13px; color: #94a3b8;">&copy; 2026 QuadSynergy. All rights reserved.</p>
+                            <p style="margin: 8px 0 0 0; font-size: 11px; color: #cbd5e1;">Sent via QuadSynergy Contact Form</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

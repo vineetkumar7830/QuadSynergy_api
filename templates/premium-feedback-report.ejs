@@ -1,0 +1,96 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>New Feedback Received</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #f1f5f9; color: #334155;">
+    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+        <tr>
+            <td style="padding: 20px 0;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" width="550" style="background-color: #ffffff; border-radius: 16px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);">
+                    <!-- Header -->
+                    <tr>
+                        <td align="center" style="padding: 25px 0; background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);">
+                            <h1 style="margin: 0; color: #ffffff; font-size: 22px; font-weight: 700; letter-spacing: -0.01em;">New Service Feedback</h1>
+                            <p style="margin: 5px 0 0 0; color: #ffedd5; font-size: 13px; opacity: 0.9;">Customer satisfaction report</p>
+                        </td>
+                    </tr>
+                    <!-- Body -->
+                    <tr>
+                        <td style="padding: 25px 30px;">
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td style="padding-bottom: 20px;">
+                                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <td width="50%" style="padding-bottom: 15px;">
+                                                    <p style="margin: 0; font-size: 10px; color: #94a3b8; text-transform: uppercase; font-weight: 700;">Customer Name</p>
+                                                    <p style="margin: 2px 0 0 0; font-size: 14px; font-weight: 600; color: #1e293b;"><%= typeof name !== 'undefined' ? name : 'N/A' %></p>
+                                                </td>
+                                                <td width="50%" style="padding-bottom: 15px;">
+                                                    <p style="margin: 0; font-size: 10px; color: #94a3b8; text-transform: uppercase; font-weight: 700;">Phone</p>
+                                                    <p style="margin: 2px 0 0 0; font-size: 14px; font-weight: 600; color: #1e293b;"><%= typeof phoneNumber !== 'undefined' ? phoneNumber : 'N/A' %></p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2" style="padding-bottom: 15px;">
+                                                    <p style="margin: 0; font-size: 10px; color: #94a3b8; text-transform: uppercase; font-weight: 700;">Email Address</p>
+                                                    <p style="margin: 2px 0 0 0; font-size: 14px; font-weight: 600;"><a href="mailto:<%= email %>" style="color: #f59e0b; text-decoration: none;"><%= typeof email !== 'undefined' ? email : 'N/A' %></a></p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2" style="padding-bottom: 15px;">
+                                                    <p style="margin: 0; font-size: 10px; color: #94a3b8; text-transform: uppercase; font-weight: 700;">Company</p>
+                                                    <p style="margin: 2px 0 0 0; font-size: 14px; font-weight: 600; color: #1e293b;"><%= typeof companyName !== 'undefined' ? companyName : 'N/A' %></p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td width="50%" style="padding: 12px; background-color: #fffbeb; border-radius: 10px; border: 1px solid #fef3c7;">
+                                                    <p style="margin: 0; font-size: 9px; color: #b45309; text-transform: uppercase; font-weight: 800;">Service Used</p>
+                                                    <p style="margin: 2px 0 0 0; font-size: 13px; font-weight: 700; color: #92400e;"><%= typeof serviceUsed !== 'undefined' ? serviceUsed : 'N/A' %></p>
+                                                </td>
+                                                <td width="2%"></td>
+                                                <td width="48%" style="padding: 12px; background-color: #fff7ed; border-radius: 10px; border: 1px solid #ffedd5;">
+                                                    <p style="margin: 0; font-size: 9px; color: #c2410c; text-transform: uppercase; font-weight: 800;">Category</p>
+                                                    <p style="margin: 2px 0 0 0; font-size: 13px; font-weight: 700; color: #9a3412;"><%= typeof feedbackCategory !== 'undefined' ? feedbackCategory : 'N/A' %></p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td align="center" style="padding: 20px; background-color: #1e293b; border-radius: 12px; margin-bottom: 25px;">
+                                        <p style="margin: 0 0 10px 0; font-size: 11px; color: #94a3b8; text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em;">Overall Rating</p>
+                                        <div style="font-size: 24px;">
+                                            <% for(let i=1; i<=5; i++) { %>
+                                                <span style="color: <%= i <= rating ? '#f59e0b' : '#475569' %>;">★</span>
+                                            <% } %>
+                                        </div>
+                                        <p style="margin: 10px 0 0 0; font-size: 13px; color: #f8fafc; font-weight: 600;">Would recommend? <span style="color: <%= recommendation === 'yes' ? '#10b981' : (recommendation === 'maybe' ? '#f59e0b' : '#ef4444') %>; text-transform: uppercase;"><%= recommendation %></span></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 15px;">
+                                        <div style="background-color: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; border-radius: 8px;">
+                                            <p style="margin: 0 0 8px 0; font-size: 10px; color: #64748b; text-transform: uppercase; font-weight: 700;">Experience Summary</p>
+                                            <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #334155;"><%= typeof experienceSummary !== 'undefined' ? experienceSummary : 'No summary provided.' %></p>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <!-- Footer -->
+                    <tr>
+                        <td align="center" style="padding: 20px; background-color: #f8fafc; border-top: 1px solid #e2e8f0;">
+                            <p style="margin: 0; font-size: 11px; color: #94a3b8;">&copy; 2026 QuadSynergy. Customer Feedback Loop.</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
